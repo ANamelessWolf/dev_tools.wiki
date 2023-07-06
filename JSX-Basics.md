@@ -8,3 +8,27 @@
 - Con react se definen los estados de la UI (_define the target UI states_), el código es declarativo no imperativo(step by steps), como en un programa en JS.
 - _Unidirectional data flow_, realiza una acción que cambia un estado y después se actualiza la vista. `View->action->state->View`
 
+## Comandos básicos
+
+Instalación de React
+
+```bash
+npm i create-react-app -g
+```
+Comprobar la instalación
+
+```bash
+create-react-app --version
+```
+
+Despues el proyecto se crea utilizando el comando
+
+```bash
+npx create-react-app first-react-app
+```
+
+Para iniciar el proyecto ejecutamos el comando
+
+```bash
+npm start
+```
