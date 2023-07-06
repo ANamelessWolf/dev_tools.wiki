@@ -21,13 +21,13 @@ Comprobar la instalación
 create-react-app --version
 ```
 
-Despues el proyecto se crea utilizando el comando
+Crear nuevo proyecto, llamado "first-react-app"
 
 ```bash
 npx create-react-app first-react-app
 ```
 
-Para iniciar el proyecto ejecutamos el comando
+Iniciar el proyecto
 
 ```bash
 npm start
